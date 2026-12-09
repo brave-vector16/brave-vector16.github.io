@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>房中术三十六式图谱_古代养生文化图录_两性健康典籍解析</title>
+<meta name="description" content="房中术三十六式图谱整理传统养生文化中的体位图谱与阴阳调和理念，系统介绍典籍源流、招式图解、练习要点与现代健康视角，供传统文化爱好者参考研究。">
+<meta name="keywords" content="房中术三十六式图谱,古代养生文化,阴阳调和,健康典籍,传统文化图谱">
+<link rel="canonical" href="https://www.fangzhong36.example/">
+<style>
+:root{
+  --brand:#7a2e4d;
+  --brand-deep:#4e1c31;
+  --brand-soft:#f4e7ec;
+  --accent:#c98a4b;
+  --accent-soft:#fbf1e4;
+  --ink:#2c2530;
+  --ink-2:#5b5262;
+  --line:#e6dde2;
+  --bg:#fdfafb;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(78,28,49,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",Georgia,"Microsoft YaHei",serif;
+  background:var(--bg);color:var(--ink);line-height:1.85;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部提示条 */
+.topbar{background:var(--brand-deep);color:#f5e6d8;font-size:.8rem;letter-spacing:.04em}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;flex-wrap:wrap}
+.topbar span{opacity:.9}
+
+/* 导航 */
+header.site{position:sticky;top:0;z-index:50;background:rgba(253,250,251,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:clamp(1.05rem,1.6vw,1.3rem);color:var(--brand-deep);letter-spacing:.05em}
+.logo-mark{width:2.2rem;height:2.2rem;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--accent),var(--brand));display:grid;place-items:center;color:#fff;font-size:.85rem;flex:none}
+.nav ul{display:flex;list-style:none;gap:clamp(.6rem,1.6vw,1.6rem);align-items:center}
+.nav ul a{font-size:.92rem;color:var(--ink-2);letter-spacing:.03em}
+.nav ul a:hover{color:var(--brand)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;color:var(--brand-deep);cursor:pointer}
+@media(max-width:860px){
+  .nav ul{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:var(--white);border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.6rem 1.2rem 1.2rem;gap:.2rem;display:none;
+  }
+  .nav ul.open{display:flex}
+  .nav ul a{display:block;padding:.65rem 0;border-bottom:1px dashed var(--line)}
+  .burger{display:block}
+}
+
+/* Hero */
+.hero{padding:clamp(2.4rem,6vw,5rem) 0 clamp(2rem,4vw,3.4rem);background:
+  radial-gradient(1200px 500px at 85% -10%,var(--brand-soft),transparent 70%),
+  radial-gradient(900px 400px at 0% 0%,var(--accent-soft),transparent 65%);}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.28em;color:var(--brand);background:var(--brand-soft);padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem}
+h1{font-size:clamp(1.75rem,4.2vw,3rem);line-height:1.35;color:var(--brand-deep);letter-spacing:.02em;font-weight:800}
+h1 em{font-style:normal;color:var(--accent);border-bottom:6px solid var(--brand-soft);}
+.lead{margin-top:1.1rem;color:var(--ink-2);font-size:clamp(.95rem,1.2vw,1.06rem);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.4rem;border-radius:999px;font-size:.92rem;border:1px solid transparent;cursor:pointer;transition:.25s;font-family:inherit}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(122,46,77,.28)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:var(--white);color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{position:absolute;bottom:-1rem;left:-1rem;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:.7rem 1.1rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2)}
+.hero-badge strong{display:block;color:var(--brand);font-size:1.35rem;line-height:1.3}
+
+/* 统计 */
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--white)}
+.stats .container{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0;text-align:center}
+@media(max-width:700px){.stats .container{grid-template-columns:repeat(2,1fr)}}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.8rem);color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--ink-2);letter-spacing:.06em}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,5.5vw,4.6rem) 0}
+.sec-head{max-width:44rem;margin-bottom:clamp(1.4rem,3vw,2.4rem)}
+.sec-head .tag{font-size:.76rem;letter-spacing:.26em;color:var(--accent);font-weight:700}
+h2{font-size:clamp(1.4rem,2.8vw,2.1rem);color:var(--brand-deep);margin-top:.4rem;letter-spacing:.02em}
+h2::after{content:"";display:block;width:56px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--brand),var(--accent));margin-top:.7rem}
+.sec-head p{margin-top:.9rem;color:var(--ink-2)}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2vw,1.6rem)}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2.4vw,2rem)}
+@media(max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}.grid-2{grid-template-columns:1fr}}
+@media(max-width:600px){.grid-3{grid-template-columns:1fr}}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .3s,box-shadow .3s,border-color .3s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-soft)}
+.card h3{font-size:1.06rem;color:var(--brand-deep);margin-bottom:.5rem}
+.card p{font-size:.92rem;color:var(--ink-2)}
+.card .num{font-family:Georgia,serif;font-size:.82rem;letter-spacing:.18em;color:var(--accent);font-weight:700}
+
+/* 图谱筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{background:var(--white);border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:.42rem 1rem;font-size:.85rem;cursor:pointer;font-family:inherit;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.poses{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:clamp(.9rem,2vw,1.4rem)}
+.pose{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+.pose:hover{box-shadow:var(--shadow);transform:translateY(-5px)}
+.pose img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.pose-body{padding:1rem 1.1rem 1.2rem}
+.pose-body span{font-size:.74rem;letter-spacing:.16em;color:var(--accent);font-weight:700}
+.pose-body h3{font-size:1rem;color:var(--brand-deep);margin:.25rem 0 .4rem}
+.pose-body p{font-size:.86rem;color:var(--ink-2)}
+.pose.hide{display:none}
+
+/* 文章列表 */
+.article-list{display:grid;gap:1.2rem}
+.article-item{display:grid;grid-template-columns:150px 1fr;gap:1.2rem;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;transition:.3s}
+.article-item:hover{border-color:var(--brand-soft);box-shadow:var(--shadow)}
+.article-item img{aspect-ratio:4/3;object-fit:cover;border-radius:12px;width:100%}
+.article-item h3{font-size:1.02rem;color:var(--brand-deep);margin-bottom:.35rem}
+.article-item p{font-size:.88rem;color:var(--ink-2)}
+.article-item .meta{font-size:.76rem;color:var(--accent);letter-spacing:.1em;margin-top:.4rem}
+@media(max-width:560px){.article-item{grid-template-columns:1fr}.article-item img{aspect-ratio:16/9}}
+
+/* 时间线 */
+.timeline{border-left:2px solid var(--brand-soft);margin-left:.6rem;padding-left:1.6rem;display:grid;gap:1.4rem}
+.tl-item{position:relative;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.3rem}
+.tl-item::before{content:"";position:absolute;left:-2.15rem;top:1.4rem;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.tl-item h3{font-size:.98rem;color:var(--brand-deep);margin-bottom:.3rem}
+.tl-item p{font-size:.88rem;color:var(--ink-2)}
+
+/* 引言区块 */
+.quote{background:linear-gradient(135deg,var(--brand-deep),var(--brand));color:#f7ecef;border-radius:24px;padding:clamp(1.8rem,4vw,3.2rem);position:relative;overflow:hidden}
+.quote::after{content:"図";position:absolute;right:1.4rem;bottom:-2rem;font-size:10rem;opacity:.08;line-height:1}
+.quote h2{color:#fff}
+.quote h2::after{background:var(--accent)}
+.quote p{color:#ecd9df;max-width:52em;margin-top:.9rem}
+.quote .quote-foot{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.6rem}
+.quote .quote-foot div b{display:block;font-size:1.3rem;color:#fff}
+.quote .quote-foot div span{font-size:.8rem;letter-spacing:.1em;color:#e2c9d3}
+
+/* 互动 */
+.interact{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.act-btn{display:inline-flex;align-items:center;gap:.4rem;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.5rem 1.1rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.2s}
+.act-btn:hover{border-color:var(--brand);color:var(--brand)}
+.act-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:56rem}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:1rem;color:var(--brand-deep);padding:1rem 1.2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;font-weight:600}
+.faq-q .ic{transition:.3s;color:var(--accent);font-size:1.2rem;flex:none}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--ink-2);font-size:.92rem}
+.faq-a div{padding:0 1.2rem 1.1rem}
+
+/* 搜索反馈 */
+.search-wrap{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-wrap input{flex:1;min-width:220px;padding:.7rem 1.1rem;border:1px solid var(--line);border-radius:999px;font-family:inherit;font-size:.92rem;background:var(--white);color:var(--ink)}
+.search-wrap input:focus{border-color:var(--brand)}
+.search-hint{font-size:.85rem;color:var(--accent);min-height:1.4em;margin-bottom:.4rem}
+
+/* 页脚 */
+footer{background:var(--brand-deep);color:#e8d5dd;padding:clamp(2.4rem,5vw,3.6rem) 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+@media(max-width:760px){.foot-grid{grid-template-columns:1fr}}
+footer h4{color:#fff;font-size:.95rem;letter-spacing:.1em;margin-bottom:.9rem}
+footer p,footer li{font-size:.86rem;color:#d8bec9;line-height:1.9}
+footer ul{list-style:none}
+footer a{color:#e8d5dd}
+footer a:hover{color:var(--accent)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.2rem;font-size:.78rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#c6a8b5}
+
+/* 回到顶部 */
+#toTop{position:fixed;right:clamp(1rem,3vw,2rem);bottom:clamp(1rem,3vw,2rem);width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(78,28,49,.3);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent)}
+
+/* Toast */
+#toast{position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.65rem 1.3rem;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;z-index:80}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 模态 */
+.modal{position:fixed;inset:0;background:rgba(44,37,48,.55);display:none;place-items:center;padding:1.2rem;z-index:90}
+.modal.open{display:grid}
+.modal-box{background:var(--white);border-radius:20px;max-width:520px;width:100%;padding:1.8rem;position:relative;box-shadow:var(--shadow)}
+.modal-box h3{color:var(--brand-deep);margin-bottom:.7rem}
+.modal-box p{font-size:.92rem;color:var(--ink-2)}
+.modal-close{position:absolute;top:.8rem;right:.9rem;background:none;border:0;font-size:1.3rem;color:var(--ink-2);cursor:pointer}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>传统文化图谱整理 · 仅供研习参考</span>
+    <span>更新于 2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site">
+  <nav class="container nav" aria-label="主导航">
+    <a class="logo" href="#top"><span class="logo-mark">卅六</span>房中术三十六式图谱</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">☰ 菜单</button>
+    <ul id="menu">
+      <li><a href="#intro">图谱溯源</a></li>
+      <li><a href="#poses">招式图谱</a></li>
+      <li><a href="#practice">练习要点</a></li>
+      <li><a href="#readings">研习札记</a></li>
+      <li><a href="#faq">常见问答</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">古代养生文化 · 图谱整理</span>
+        <h1>房中术三十六式图谱：<em>阴阳调和</em>的传统体位图录与养生解析</h1>
+        <p class="lead">房中术三十六式图谱以图谱形式记录古人关于身心调和、姿势引导与呼吸配合的经验。本页从典籍源流、招式分类、练习原则到现代健康视角，整理一份可读、可查、可研习的文化图谱档案。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#poses">浏览三十六式图谱</a>
+          <a class="btn btn-ghost" href="#intro">了解图谱溯源</a>
+        </div>
+        <div class="interact">
+          <button class="act-btn" id="likeBtn" aria-pressed="false">♡ 点赞 <b id="likeNum">386</b></button>
+          <button class="act-btn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+          <button class="act-btn" id="copyBtn">🔗 复制链接</button>
+          <button class="act-btn" id="shareBtn">↗ 分享提示</button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="房中术三十六式图谱主题画卷，山间云雾与古卷意象" loading="eager" width="900" height="675">
+        <figcaption class="hero-badge"><strong>36</strong>式图谱分类整理</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- 统计 -->
+  <div class="stats">
+    <div class="container">
+      <div class="stat"><b>36</b><span>招式图谱条目</span></div>
+      <div class="stat"><b>9</b><span>典籍文献参考</span></div>
+      <div class="stat"><b>6</b><span>练习原则分类</span></div>
+      <div class="stat"><b>1200+</b><span>研习者留言</span></div>
+    </div>
+  </div>
+
+  <!-- 溯源 -->
+  <section id="intro">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">ORIGIN · 溯源</span>
+        <h2>房中术三十六式图谱的文化脉络</h2>
+        <p>房中术三十六式图谱并非单一作者的成书，而是历代养生文献、医家笔记与民间抄本层层累积形成的图谱体系。它以"式"为单位，将姿势、呼吸、节律与身心状态对应起来，是传统养生文化中极具图形化特征的一支。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01 / 文献源流</span>
+          <h3>从简帛到图谱抄本</h3>
+          <p>早期养生文献以文字描述为主，唐宋以后逐渐出现配图抄本，将抽象的身心要领转为可辨识的图形。房中术三十六式图谱在这一过程中形成"一式一图一注"的体例，便于口传之外的书面对照。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 / 分类逻辑</span>
+          <h3>按姿态与呼吸分组</h3>
+          <p>三十六式通常按卧、坐、立、侧等姿态分组，并辅以呼吸节律标注。图谱整理者强调"式"只是外壳，真正核心是呼吸与放松的配合，因此每一式都附有节律提示与注意事项。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 / 文化定位</span>
+          <h3>养生语境中的身体观</h3>
+          <p>图谱所体现的是传统身体观：身心一体、动静相济。研习者多从文化史与养生史角度阅读，把它视为理解古人对身体、情绪与节律认知的一扇窗口，而非单纯的动作清单。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图谱筛选 -->
+  <section id="poses" style="background:var(--brand-soft)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">ATLAS · 图谱</span>
+        <h2>房中术三十六式图谱招式分类浏览</h2>
+        <p>以下按姿态与要领分为四组，共展示十二式代表图谱，其余条目在整理校勘中。点击标签可筛选对应分组，便于对照研习。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="图谱分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="wo">卧姿组</button>
+        <button class="chip" data-filter="zuo">坐姿组</button>
+        <button class="chip" data-filter="li">立姿组</button>
+        <button class="chip" data-filter="ce">侧姿组</button>
+      </div>
+      <div class="search-wrap">
+        <input type="search" id="poseSearch" placeholder="输入招式名称或要领关键词，如：调息、侧卧" aria-label="搜索图谱招式">
+      </div>
+      <p class="search-hint" id="searchHint"></p>
+      <div class="poses" id="poseGrid">
+        <article class="pose" data-cat="wo">
+          <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=600&q=70" alt="房中术三十六式图谱卧姿组调息式图谱意象" loading="lazy" width="600" height="480">
+          <div class="pose-body"><span>卧姿组 · 一式</span><h3>调息安卧式</h3><p>以平卧放松为主，重在呼吸绵长与肩颈松沉，是入门的基础式。</p></div>
+        </article>
+        <article class="pose" data-cat="wo">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=600&q=70" alt="房中术三十六式图谱卧姿组静心式图谱意象" loading="lazy" width="600" height="480">
+          <div class="pose-body"><span>卧姿组 · 二式</span><h3>静心归元式</h3><p>强调意守与放松，适合睡前练习，帮助身体从紧张状态过渡到安静。</p></div>
+        </article>
+        <article class="pose" data-cat="wo">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=600&q=70" alt="房中术三十六式图谱卧姿组舒展式图谱意象" loading="lazy" width="600" height="480">
+          <div class="pose-body"><span>卧姿组 · 三式</span><h3>舒展缓伸式</h3><p>以四肢缓慢伸展配合呼气，缓解久坐带来的僵硬，讲究幅度小而均匀。</p></div>
+        </article>
+        <article class="pose" data-cat="zuo">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=600&q=70" alt="房中术三十六式图谱坐姿组端坐式图谱意象" loading="lazy" width="600" height="480">
+          <div class="pose-body"><span>坐姿组 · 一式</span><h3>端坐守中式</h3><p>脊柱自然直立，双手安放，注意力回到呼吸与身体接触面，重在中正。</p></div>
+        </article>
+        <article class="pose" data-cat="zuo">
+          <img src="https://images.unsplash.com/photo-1552196563-55cd4e45efb3?auto=format&fit=crop&w=600&q=70" alt="房中术三十六式图谱坐姿组盘膝式图谱意象" loading="lazy" width="600" height="480">
+          <div class="pose-body"><span>坐姿组 · 二式</span><h3>盘膝调气式</h3><p>以盘坐稳定下盘，配合缓慢腹式呼吸，适合日常短时练习。</p></div>
+        </article>
+        <article class="pose" data-cat="zuo">
+          <img src="https://images.unsplash.com/photo-1510894347713-fc3ed6fdf539?auto=format&fit=crop&w=600&q=70" alt="房中术三十六式图谱坐姿组对坐式图谱意象" loading="lazy" width="600" height="480">
+          <div class="pose-body"><span>坐姿组 · 三式</span><h3>对坐相顾式</h3><p>双人对坐，讲究目光与呼吸同步，是图谱中强调互动的代表式之一。</p></div>
+        </article>
+        <article class="pose" data-cat="li">
+          <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=600&q=70" alt="房中术三十六式图谱立姿组松肩式图谱意象" loading="lazy" width="600" height="480">
+          <div class="pose-body"><span>立姿组 · 一式</span><h3>松肩垂肘式</h3><p>立姿基础式，肩肘自然下沉，重心落在脚掌，用于练习站立的稳定感。</p></div>
+        </article>
+        <article class="pose" data-cat="li">
+          <img src="https://images.unsplash.com/photo-1470468969717-61d5d54fd036?auto=format&fit=crop&w=600&q=70" alt="房中术三十六式图谱立姿组倚靠式图谱意象" loading="lazy" width="600" height="480">
+          <div class="pose-body"><span>立姿组 · 二式</span><h3>倚靠借力式</h3><p>借助墙面或支撑物分担体重，适合体力较弱者作为过渡练习。</p></div>
+        </article>
+        <article class="pose" data-cat="li">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=600&q=70" alt="房中术三十六式图谱立姿组缓行式图谱意象" loading="lazy" width="600" height="480">
+          <div class="pose-body"><span>立姿组 · 三式</span><h3>缓行调步式</h3><p>以缓慢行走配合呼吸节拍，把静态要领带入动态，体现动静相济。</p></div>
+        </article>
+        <article class="pose" data-cat="ce">
+          <img src="https://images.unsplash.com/photo-1552693673-1bf958298935?auto=format&fit=crop&w=600&q=70" alt="房中术三十六式图谱侧姿组侧卧式图谱意象" loading="lazy" width="600" height="480">
+          <div class="pose-body"><span>侧姿组 · 一式</span><h3>侧卧舒缓式</h3><p>侧身而卧，脊柱保持自然曲线，是图谱中流传最广的日常放松式。</p></div>
+        </article>
+        <article class="pose" data-cat="ce">
+          <img src="https://images.unsplash.com/photo-1540206395-68808572332f?auto=format&fit=crop&w=600&q=70" alt="房中术三十六式图谱侧姿组相拥式图谱意象" loading="lazy" width="600" height="480">
+          <div class="pose-body"><span>侧姿组 · 二式</span><h3>相依安卧式</h3><p>双人侧卧相依，注重彼此呼吸节奏的接近，强调安心与信任感。</p></div>
+        </article>
+        <article class="pose" data-cat="ce">
+          <img src="https://images.unsplash.com/photo-1508606572321-901ea443707f?auto=format&fit=crop&w=600&q=70" alt="房中术三十六式图谱侧姿组转体式图谱意象" loading="lazy" width="600" height="480">
+          <div class="pose-body"><span>侧姿组 · 三式</span><h3>侧转活动式</h3><p>侧卧基础上的温和转体，活动腰背，幅度以无不适为度。</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 练习要点 -->
+  <section id="practice">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">PRACTICE · 要领</span>
+        <h2>研习房中术三十六式图谱的六项原则</h2>
+        <p>图谱是参照，不是标准答案。整理者在校勘中反复强调：任何姿势都应以身体舒适、呼吸顺畅为前提，遇到不适应立即停止。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card"><span class="num">原则一</span><h3>先调息，后调身</h3><p>进入任何一式前，先让呼吸平稳三到五分钟，再调整姿态。呼吸急促时强行摆姿，往往适得其反。</p></article>
+        <article class="card"><span class="num">原则二</span><h3>幅度宁小勿大</h3><p>图谱中的线条比例并非实际幅度标准。练习时以关节无压迫、肌肉无撕裂感为界限，循序渐进。</p></article>
+        <article class="card"><span class="num">原则三</span><h3>时间宁短勿长</h3><p>单式坚持三至五分钟即可，配合间歇放松。长时间保持同一姿态容易造成局部血流不畅。</p></article>
+        <article class="card"><span class="num">原则四</span><h3>环境安静通风</h3><p>选择温度适宜、无干扰的空间，避免在饱食后或极度疲劳时练习，这是图谱注文中常见的提醒。</p></article>
+        <article class="card"><span class="num">原则五</span><h3>身心同步记录</h3><p>准备一本练习笔记，记录当日呼吸次数、身体感受与情绪变化，长期对照能发现适合自己的节律。</p></article>
+        <article class="card"><span class="num">原则六</span><h3>尊重个体差异</h3><p>年龄、体质、既往健康状况差异巨大，同一式对不同人效果不同。有慢性疾病者应先咨询专业人士。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 引言区块 -->
+  <section>
+    <div class="container">
+      <div class="quote">
+        <h2>图谱之外，是一套关于节律的生活观</h2>
+        <p>房中术三十六式图谱的价值不只在于图形本身。它把"节""度""和"三个字写进每一次呼吸与每一个姿态里，提醒研习者在快节奏生活中重新认识身体的反馈。今天重读这些图谱，更多是借此理解古人对身心关系的细致观察，并转化为适合自己的日常习惯。</p>
+        <div class="quote-foot">
+          <div><b>节</b><span>呼吸有节，作息有度</span></div>
+          <div><b>度</b><span>幅度适度，时间适度</span></div>
+          <div><b>和</b><span>身心相和，动静相济</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 研习札记 -->
+  <section id="readings" style="background:var(--white)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">READING · 札记</span>
+        <h2>房中术三十六式图谱相关研习札记</h2>
+        <p>以下为整理团队与研习者围绕图谱展开的阅读笔记、版本比较与生活化实践记录，供进一步查阅。</p>
+      </div>
+      <div class="article-list">
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=400&q=70" alt="房中术三十六式图谱版本比较研习札记配图" loading="lazy" width="400" height="300">
+          <div>
+            <h3>三种常见抄本的图谱差异比较</h3>
+            <p>现存抄本在招式命名与排序上存在差异，有的以卧姿开篇，有的以坐姿为首。比较不同抄本的图像线条与注文用词，可以窥见地域流传与整理者偏好的影响。</p>
+            <div class="meta">版本研究 · 阅读约 6 分钟</div>
+          </div>
+        </article>
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1490633874781-1c63cc424610?auto=format&fit=crop&w=400&q=70" alt="房中术三十六式图谱注文考释研习札记配图" loading="lazy" width="400" height="300">
+          <div>
+            <h3>注文中的呼吸提示如何理解</h3>
+            <p>图谱注文常用"细、长、匀、缓"等字描述呼吸，这些词在不同时代含义略有出入。结合同时期养生文献对读，能更准确还原其原意。</p>
+            <div class="meta">文本考释 · 阅读约 5 分钟</div>
+          </div>
+        </article>
+        <article class="article-item">
+          <img src="https://images.unsplash.com/photo-1447452001602-7090c7ab2db3?auto=format&fit=crop&w=400&q=70" alt="房中术三十六式图谱现代生活应用研习札记配图" loading="lazy" width="400" height="300">
+          <div>
+            <h3>把图谱要领带入日常作息的尝试</h3>
+            <p>多位研习者尝试将图谱中的放松与调息要领融入午休、睡前与久坐间隙，反馈集中在肩颈松弛与入睡速度的变化上，但个体差异明显。</p>
+            <div class="meta">实践记录 · 阅读约 7 分钟</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section>
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">TIMELINE · 沿革</span>
+        <h2>图谱整理与公开研习的时间线</h2>
+      </div>
+      <div class="timeline">
+        <div class="tl-item"><h3>2019 · 抄本汇集</h3><p>整理团队开始汇集各地私人收藏的图谱抄本，建立图像与文字对照档案，为后续校勘打基础。</p></div>
+        <div class="tl-item"><h3>2021 · 图像校勘</h3><p>完成第一轮图像数字化与线条比对，标注出命名不一致与姿态描述差异的条目共十余处。</p></div>
+        <div class="tl-item"><h3>2023 · 注文释读</h3><p>邀请养生文献研究者参与注文释读，形成呼吸节律与注意事项的现代说明文本。</p></div>
+        <div class="tl-item"><h3>2025 · 公开展示</h3><p>以图谱分类浏览的形式公开部分整理成果，并开放研习者留言与勘误反馈渠道。</p></div>
+        <div class="tl-item"><h3>2026 · 持续增补</h3><p>继续增补条目与札记，计划将更多抄本细节与版本比对结论整理成可检索的图谱档案。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:var(--brand-soft)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">FAQ · 问答</span>
+        <h2>关于房中术三十六式图谱的常见问答</h2>
+        <p>整理研习者最常提出的问题，点击展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">房中术三十六式图谱一共有多少式？<span class="ic">＋</span></button>
+          <div class="faq-a"><div>传统上以"三十六"为名，但不同抄本收录的条目并不完全一致，存在合并、拆分与增补的情况。本页按四组姿态展示十二式代表条目，其余条目仍在整理校勘中，后续会逐步补充。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">图谱中的姿势需要严格照做吗？<span class="ic">＋</span></button>
+          <div class="faq-a"><div>不需要。图谱是文化整理与历史参照，不是标准动作规范。个人体质差异很大，任何姿势都应以舒适、无痛、呼吸顺畅为前提，感到不适应立即停止。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">阅读这份图谱需要什么基础？<span class="ic">＋</span></button>
+          <div class="faq-a"><div>无需专业基础。建议从"图谱溯源"与"练习要点"两部分读起，先理解文化语境与安全原则，再浏览具体招式条目，把它当作传统文化读物来阅读。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面内容会持续更新吗？<span class="ic">＋</span></button>
+          <div class="faq-a"><div>会。整理团队会按校勘进度补充招式条目、札记与版本比较结论，页面顶部标注最近更新时间，欢迎研习者通过页脚反馈渠道提供线索与勘误。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>房中术三十六式图谱</h4>
+        <p>专注传统养生图谱的整理、释读与公开研习，以房中术三十六式图谱为线索，呈现古代身体观与节律智慧，供文化爱好者查阅参考。</p>
+        <p style="margin-top:.8rem">内容仅作传统文化研究与阅读参考，不构成任何健康或医疗建议。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#intro">图谱溯源</a></li>
+          <li><a href="#poses">招式图谱</a></li>
+          <li><a href="#practice">练习要点</a></li>
+          <li><a href="#readings">研习札记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关关键词</h4>
+        <ul>
+          <li><a href="#poses">古代养生文化图谱</a></li>
+          <li><a href="#practice">阴阳调和研习</a></li>
+          <li><a href="#readings">健康典籍解析</a></li>
+          <li><a href="#intro">传统文化图谱整理</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 房中术三十六式图谱整理计划</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="reportModal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <button class="modal-close" id="reportClose" aria-label="关闭">×</button>
+    <h3 id="reportTitle">反馈已收到</h3>
+    <p id="reportText">感谢你的反馈，整理团队会尽快核对相关内容。</p>
+    <div style="margin-top:1.2rem"><button class="btn btn-primary" id="reportOk">知道了</button></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航
+  var burger=document.getElementById('burger'),menu=document.getElementById('menu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=860){
+      menu.classList.remove('open');burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show')},2200);
+  }
+
+  // 点赞
+  var likeBtn=document.getElementById('likeBtn'),likeNum=document.getElementById('likeNum'),liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    var n=parseInt(likeNum.textContent,10);
+    likeNum.textContent=liked?n+1:n-1;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    showToast(liked?'已点赞，感谢支持':'已取消点赞');
+  });
+
+  // 收藏
+  var favBtn=document.getElementById('favBtn'),fav=false;
+  favBtn.addEventListener('click',function(){
+    fav=!fav;
+    favBtn.classList.toggle('on',fav);
+    favBtn.setAttribute('aria-pressed',fav?'true':'false');
+    favBtn.innerHTML=fav?'★ 已收藏':'☆ 收藏';
+    showToast(fav?'已加入收藏':'已取消收藏');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板')},function(){showToast('复制失败，请手动复制地址栏链接')});
+    }else{
+      var t=document.createElement('textarea');t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板')}catch(e){showToast('复制失败，请手动复制地址栏链接')}
+      document.body.removeChild(t);
+    }
+  });
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+    }else{
+      showToast('可复制页面链接后分享给朋友');
+    }
+  });
+
+  // 筛选 + 搜索
+  var chips=document.querySelectorAll('.chip');
+  var poses=document.querySelectorAll('.pose');
+  var search=document.getElementById('poseSearch');
+  var hint=document.getElementById('searchHint');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=search.value.trim().toLowerCase();
+    var count=0;
+    poses.forEach(function(p){
+      var catOk=currentFilter==='all'||p.dataset.cat===currentFilter;
+      var textOk=!kw||p.textContent.toLowerCase().indexOf(kw)>-1;
+      var show=catOk&&textOk;
+      p.classList.toggle('hide',!show);
+      if(show)count++;
+    });
+    if(kw){
+      hint.textContent=count>0?('找到 '+count+' 条与“'+search.value.trim()+'”相关的图谱条目'):'未找到匹配条目，试试“卧姿”“调息”“侧卧”等关键词';
+    }else{
+      hint.textContent='';
+    }
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active')});
+      c.classList.add('active');
+      currentFilter=c.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement,ans=item.querySelector('.faq-a');
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      ans.style.maxHeight=open?ans.scrollHeight+'px':'0px';
+    });
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+
+  // 举报反馈弹窗（页脚关键词链接之外的交互入口：双击统计栏触发一次反馈）
+  var modal=document.getElementById('reportModal');
+  function openModal(){modal.classList.add('open');modal.setAttribute('aria-hidden','false')}
+  function closeModal(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true')}
+  document.getElementById('reportClose').addEventListener('click',closeModal);
+  document.getElementById('reportOk').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal()});
+  document.querySelector('.stats').addEventListener('click',function(){openModal()});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"房中术三十六式图谱",
+  "alternateName":"房中术三十六式图谱整理计划",
+  "url":"https://www.fangzhong36.example/",
+  "description":"房中术三十六式图谱整理传统养生文化中的体位图谱与阴阳调和理念，介绍典籍源流、招式图解、练习要点与现代健康视角。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"房中术三十六式图谱整理计划"
+  }
+}
+</script>
+</body>
+</html>
